@@ -1,8 +1,10 @@
+alacritty
 alsa-firmware
 alsa-tools
 alsa-utils
 amd-ucode
 ark
+asciinema
 audacity
 base
 base-devel
@@ -36,7 +38,6 @@ git-filter-repo
 glfw
 gram
 graphviz
-grim
 grub
 gst-plugin-pipewire
 gwenview
@@ -93,7 +94,6 @@ os-prober
 packagekit-qt6
 partitionmanager
 pavucontrol
-perl-image-exiftool
 pipewire-alsa
 pipewire-jack
 pipewire-pulse
@@ -120,12 +120,15 @@ qemu-ui-curses
 raylib
 reflector
 rsync
-slurp
+rustup
 smartmontools
 sof-firmware
 spectacle
 steam
+strawberry
 sudo
+swayimg
+system-config-printer
 systemsettings
 tex-gyre-fonts
 texlive-basic

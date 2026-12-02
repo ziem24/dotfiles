@@ -151,6 +151,7 @@ EnableRemoteFolderThumbnail=false
 MaximumRemoteSize=1048576000
 
 [Shortcuts]
+Help=
 OpenMainMenu=
 
 [WM]

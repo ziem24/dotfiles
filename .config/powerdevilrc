@@ -16,6 +16,7 @@ AutoSuspendAction=0
 AutoSuspendIdleTimeoutSec=1800
 
 [Battery][Display]
+DisplayBrightness=50
 UseProfileSpecificDisplayBrightness=true
 
 [Battery][Keyboard]
